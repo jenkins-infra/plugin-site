@@ -36,7 +36,7 @@
         "xml2js": "0.6.2"
     },
     "devDependencies": {
-        "@babel/preset-env": "7.29.14",
+        "@babel/preset-env": "8.1.4",
         "babel-jest": "30.5.2",
         "eslint": "10.16.0",
         "jest": "30.5.2",
