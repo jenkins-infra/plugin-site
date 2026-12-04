@@ -4402,7 +4402,7 @@ __metadata:
     postcss-url: "npm:10.1.4"
     prismjs: "npm:1.30.0"
     react: "npm:19.3.1"
-    react-chartjs-2: "npm:5.3.1"
+    react-chartjs-2: "npm:6.0.0"
     react-dom: "npm:19.3.1"
     react-helmet: "npm:6.1.0"
     react-radio-group: "npm:3.0.3"
@@ -18174,13 +18174,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-chartjs-2@npm:5.3.1":
-  version: 5.3.1
-  resolution: "react-chartjs-2@npm:5.3.1"
+"react-chartjs-2@npm:6.0.0":
+  version: 6.0.0
+  resolution: "react-chartjs-2@npm:6.0.0"
   peerDependencies:
     chart.js: ^4.1.1
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/40fac3fe23a163232d952bf5cd2a14d7baceadea326b57909d5e556ed2481b7cfb177582ac8f39b8dc51ac11f3d19a6127784746f35f5771181ab700110e7326
+  checksum: 10c0/b4e0faf8a221692ee7f1fc53c027258cfa0d64a8058ebf180d607247fcbe5bcdf7e70190fdade14fae3c204ebd677e7b15c2fb45804b910f461848efd5adc693
   languageName: node
   linkType: hard
 
