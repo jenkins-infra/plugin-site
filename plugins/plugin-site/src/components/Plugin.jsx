@@ -1,6 +1,6 @@
 import PropTypes from 'prop-types';
 import React from 'react';
-import {navigate} from 'gatsby';
+import {Link} from 'gatsby';
 import {cleanTitle, formatPercentage} from '../commons/helper';
 import Icon from '../components/Icon';
 import PluginLabels from '../components/PluginLabels';
@@ -27,12 +27,12 @@ Developers.propTypes = PluginDevelopers.propTypes;
 function Plugin({plugin: {name, title, stats, labels, excerpt, developers, buildDate, releaseTimestamp, healthScore}}) {
     const installStr = stats.currentInstallPercentage ? formatPercentage(stats.currentInstallPercentage) : '?';
     return (
-        <div onClick={() => navigate(`/${name}/`)} className="Plugin--PluginContainer">
+        <div className="Plugin--PluginContainer">
             <div className="Plugin--IconContainer">
                 <Icon title={title} />
             </div>
             <div className="Plugin--TitleContainer">
-                <h4>{cleanTitle(title)}</h4>
+                <h4><Link to={`/${name}/`}>{cleanTitle(title)}</Link></h4>
             </div>
             <div className="Plugin--InstallsContainer">
                 {`Used by ${installStr} of controllers`}
