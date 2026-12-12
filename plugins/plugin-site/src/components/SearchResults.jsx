@@ -34,7 +34,7 @@ function SearchResults({results, setPage, view}) {
             </div>
             <div id="cb-item-finder-grid-box" className={`SearchResults--GridBox SearchResults--${view}`}>
                 {results.plugins.map(plugin => (
-                    <div className="SearchResults--ItemBox" key={plugin.name} role="button">
+                    <div className="SearchResults--ItemBox" key={plugin.name}>
                         <Plugin plugin={plugin} />
                     </div>
                 ))}
