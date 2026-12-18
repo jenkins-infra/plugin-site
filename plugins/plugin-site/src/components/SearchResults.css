@@ -45,6 +45,11 @@
         text-decoration: none;
         cursor: pointer;
     }
+
+    &:has(.Plugin--TitleContainer a:focus-visible) {
+        outline: 2px solid var(--link-color);
+        outline-offset: 2px;
+    }
 }
 
 .Plugin--PluginContainer {
@@ -58,6 +63,8 @@
 
     & a, & a:visited {
         color: var(--link-color);
+        position: relative;
+        z-index: 2;
     }
 
     &:hover {
@@ -70,6 +77,7 @@
     display: block;
     grid-area: icon;
     opacity: 0.75;
+    pointer-events: none;
     position: absolute;
     right: 0.25rem;
     z-index: 9;
@@ -105,7 +113,24 @@
         margin: 0 0 0.25rem;
         max-height: 2.2rem;
         overflow: hidden;
-        position: relative;
+    }
+
+    /* Stretched link: the title link's ::after covers the whole card. */
+    & a, & a:visited {
+        color: inherit;
+        position: static;
+        text-decoration: none;
+    }
+
+    & a::after {
+        content: "";
+        inset: 0;
+        position: absolute;
+        z-index: 1;
+    }
+
+    & a:focus-visible {
+        outline: none;
     }
 }
 
