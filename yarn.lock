@@ -5122,7 +5122,7 @@ __metadata:
     jest-junit: "npm:17.0.0"
     lint-staged: "npm:17.7.0"
     papaparse: "npm:^5.5.4"
-    postcss-calc: "npm:11.3.0"
+    postcss-calc: "npm:11.3.1"
     postcss-css-variables: "npm:0.19.0"
     postcss-import: "npm:17.0.1"
     postcss-merge-rules: "npm:9.1.5"
@@ -17649,14 +17649,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-calc@npm:11.3.0":
-  version: 11.3.0
-  resolution: "postcss-calc@npm:11.3.0"
+"postcss-calc@npm:11.3.1":
+  version: 11.3.1
+  resolution: "postcss-calc@npm:11.3.1"
   dependencies:
-    "@csstools/css-tokenizer": "npm:^4.0.2"
+    "@csstools/css-tokenizer": "npm:^4.0.3"
   peerDependencies:
-    postcss: ^8.5.30
-  checksum: 10c0/9f7cae0ff4311134277101514f2b5c828130f058b48b77fe07cf81abcf4eb0ae01fa657c7c232bedba44062efd0f8b8ff29a0f7aa3556c402ab1945c82d3a132
+    postcss: ^8.5.35
+  checksum: 10c0/3798fb84260a465ab41214c2f204bab5ccf7592487d34290a28ccfbf3a9f174c2f46d4b9b958b547e1bddd6a4611c8f1e0c81e598f99d9417bbc40213858b0e7
   languageName: node
   linkType: hard
 
