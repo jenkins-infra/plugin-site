@@ -31,15 +31,14 @@ function useFilterHooks() {
         setData(newData);
     };
 
+    const updateFilters = (changes) => {
+        const newData = {...data, page: 1, ...changes};
+        navigate(`/ui/search?${new URLSearchParams(newData)}`);
+        ret.setData(newData);
+    };
+
     ['categories', 'labels', 'view', 'page', 'query'].forEach(key => {
-        ret[`set${ucFirst(key)}`] = (val) => {
-            const newData = {...data, [key]: val};
-            if (key !== 'page') {
-                newData.page = 1;
-            }
-            navigate(`/ui/search?${new URLSearchParams({...newData})}`);
-            ret.setData(newData);
-        };
+        ret[`set${ucFirst(key)}`] = (val) => updateFilters({[key]: val});
     });
 
     ret['setQuerySilent'] = (val) => {
@@ -47,10 +46,7 @@ function useFilterHooks() {
         ret.setData(newData);
     };
 
-    ret.clearCriteria = () => {
-        ret.setCategories([]);
-        ret.setLabels([]);
-    };
+    ret.clearCriteria = () => updateFilters({categories: [], labels: []});
 
     ret.toggleCategory = (category) => {
         const vals = new Set(data.categories);
