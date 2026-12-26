@@ -13841,17 +13841,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"inline-style-parser@npm:0.2.10":
+  version: 0.2.10
+  resolution: "inline-style-parser@npm:0.2.10"
+  checksum: 10c0/875591da7ab6fb83b8bed7b30a963f185d6a166af5de77514bdf6b575ac6fa475180b57665763b1593e21fb5cadee226365f5213fe91d481d8d166198b8a1d64
+  languageName: node
+  linkType: hard
+
 "inline-style-parser@npm:0.2.7":
   version: 0.2.7
   resolution: "inline-style-parser@npm:0.2.7"
   checksum: 10c0/d884d76f84959517430ae6c22f0bda59bb3f58f539f99aac75a8d786199ec594ed648c6ab4640531f9fc244b0ed5cd8c458078e592d016ef06de793beb1debff
-  languageName: node
-  linkType: hard
-
-"inline-style-parser@npm:0.2.9":
-  version: 0.2.9
-  resolution: "inline-style-parser@npm:0.2.9"
-  checksum: 10c0/1ec6b096dec6b0da02c81082704c03c6c22b3361f98ab61656cce1f18b0eaaded5719011b8581fbc872a6773be4cba8b90b2a01f3f4f2eeec2402f5be6799c80
   languageName: node
   linkType: hard
 
@@ -20780,11 +20780,11 @@ __metadata:
   linkType: hard
 
 "style-to-object@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "style-to-object@npm:2.0.2"
+  version: 2.0.3
+  resolution: "style-to-object@npm:2.0.3"
   dependencies:
-    inline-style-parser: "npm:0.2.9"
-  checksum: 10c0/112362357d75d16f58985af36927a95f67214b6279ddbb43292a1d030dbda3f8774dee9aa70e9d422ebad07d23de9a8468c265ee915ed7bafc811722a6de2fec
+    inline-style-parser: "npm:0.2.10"
+  checksum: 10c0/c53567694569e4e2f78c224a2c6ea5c3574fbefb212556f24d81ed520ea93c7c91794f0d2da90de54d76cd3a00872fed08cdd5166bdbdef73a06c8e5a6d57c7d
   languageName: node
   linkType: hard
 
