@@ -118,8 +118,8 @@ function SearchPage({location}) {
     React.useEffect(() => {
         const parsed = Object.fromEntries(new URLSearchParams(location.search));
         parsed.query = parsed.query || '';
-        parsed.categories = (parsed.categories || '').split(',');
-        parsed.labels = (parsed.labels || '').split(',');
+        parsed.categories = (parsed.categories || '').split(',').filter(Boolean);
+        parsed.labels = (parsed.labels || '').split(',').filter(Boolean);
         setData(parsed);
         doSearch(parsed, setResults, categoriesMap);
     }, [location]);
