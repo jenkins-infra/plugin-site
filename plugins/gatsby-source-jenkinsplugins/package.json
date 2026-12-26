@@ -24,7 +24,7 @@
         "cheerio": "^1.2.0",
         "date-fns": "^4.4.0",
         "find-package-json": "^1.2.0",
-        "gatsby-source-filesystem": "5.16.0",
+        "gatsby-source-filesystem": "5.16.1",
         "p-queue": "^10.0.0",
         "rehype-stringify": "^10.0.1",
         "remark": "^15.0.1",

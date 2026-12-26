@@ -42,7 +42,7 @@
     "devDependencies": {
         "@babel/cli": "7.29.20",
         "@babel/core": "7.29.21",
-        "babel-preset-gatsby-package": "3.16.0",
+        "babel-preset-gatsby-package": "3.16.1",
         "cross-env": "10.1.0"
     },
     "peerDependencies": {

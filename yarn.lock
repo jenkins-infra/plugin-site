@@ -4286,15 +4286,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@gatsbyjs/parcel-namer-relative-to-cwd@npm:^2.16.0":
-  version: 2.16.0
-  resolution: "@gatsbyjs/parcel-namer-relative-to-cwd@npm:2.16.0"
+"@gatsbyjs/parcel-namer-relative-to-cwd@npm:2.16.1":
+  version: 2.16.1
+  resolution: "@gatsbyjs/parcel-namer-relative-to-cwd@npm:2.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     "@parcel/namer-default": "npm:2.8.3"
     "@parcel/plugin": "npm:2.8.3"
-    gatsby-core-utils: "npm:^4.16.0"
-  checksum: 10c0/177b3e0bb5369a02da94db3f88a49458849bc1d265b472dad6cc64aad38b52b742c5cf0fc580c8e060e3e2e067a899f3aeb4b35cdc5b858534f03adc049477c8
+    gatsby-core-utils: "npm:^4.16.1"
+  checksum: 10c0/8505256ceb899ab0210c6aa513f7e3dfa24eec81cfff217ca51ed2cfda994b08f553cb2de8f3bc0d89dc6467e561161027423efbf2ee7a4049a14f51fa23b59a
   languageName: node
   linkType: hard
 
@@ -5047,7 +5047,7 @@ __metadata:
     date-fns: "npm:^4.4.0"
     eslint: "npm:10.17.0"
     find-package-json: "npm:^1.2.0"
-    gatsby-source-filesystem: "npm:5.16.0"
+    gatsby-source-filesystem: "npm:5.16.1"
     jest: "npm:30.5.2"
     nock: "npm:15.0.7"
     p-queue: "npm:^10.0.0"
@@ -5069,7 +5069,7 @@ __metadata:
     "@babel/cli": "npm:7.29.20"
     "@babel/core": "npm:7.29.21"
     "@babel/runtime": "npm:7.29.20"
-    babel-preset-gatsby-package: "npm:3.16.0"
+    babel-preset-gatsby-package: "npm:3.16.1"
     cross-env: "npm:10.1.0"
     hast-util-raw: "npm:^9.1.0"
     lodash: "npm:^4.18.1"
@@ -5104,7 +5104,7 @@ __metadata:
     algoliasearch: "npm:5.68.0"
     axios-retry: "npm:4.5.0"
     babel-jest: "npm:30.5.2"
-    babel-preset-gatsby: "npm:3.16.0"
+    babel-preset-gatsby: "npm:3.16.1"
     chart.js: "npm:4.6.3"
     cheerio: "npm:1.2.0"
     classnames: "npm:2.5.1"
@@ -5120,22 +5120,22 @@ __metadata:
     eslint-plugin-react: "npm:7.37.5"
     find-package-json: "npm:1.2.0"
     fsevents: "npm:^2.3.3"
-    gatsby: "npm:5.16.1"
-    gatsby-cli: "npm:5.16.0"
+    gatsby: "npm:5.16.2"
+    gatsby-cli: "npm:5.16.1"
     gatsby-plugin-algolia: "npm:1.0.3"
-    gatsby-plugin-canonical-urls: "npm:5.16.0"
+    gatsby-plugin-canonical-urls: "npm:5.16.1"
     gatsby-plugin-extract-schema: "npm:0.2.2"
-    gatsby-plugin-image: "npm:3.16.0"
-    gatsby-plugin-nprogress: "npm:5.16.0"
-    gatsby-plugin-postcss: "npm:6.16.0"
-    gatsby-plugin-react-helmet: "npm:6.16.0"
+    gatsby-plugin-image: "npm:3.16.1"
+    gatsby-plugin-nprogress: "npm:5.16.1"
+    gatsby-plugin-postcss: "npm:6.16.1"
+    gatsby-plugin-react-helmet: "npm:6.16.1"
     gatsby-plugin-robots-txt: "npm:1.8.0"
-    gatsby-plugin-sharp: "npm:5.16.0"
-    gatsby-plugin-sitemap: "npm:6.16.0"
+    gatsby-plugin-sharp: "npm:5.16.1"
+    gatsby-plugin-sitemap: "npm:6.16.1"
     gatsby-remark-source-name: "npm:1.0.0"
-    gatsby-source-filesystem: "npm:5.16.0"
-    gatsby-transformer-asciidoc: "npm:4.16.0"
-    gatsby-transformer-sharp: "npm:5.16.0"
+    gatsby-source-filesystem: "npm:5.16.1"
+    gatsby-transformer-asciidoc: "npm:4.16.1"
+    gatsby-transformer-sharp: "npm:5.16.1"
     github-syntax-dark: "npm:0.5.0"
     github-syntax-light: "npm:0.5.0"
     identity-obj-proxy: "npm:3.0.0"
@@ -8211,7 +8211,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:^1.18.1, axios@npm:^1.6.4, axios@npm:^1.6.7":
+"axios@npm:^1.13.5":
+  version: 1.23.0
+  resolution: "axios@npm:1.23.0"
+  dependencies:
+    follow-redirects: "npm:^1.16.2"
+    form-data: "npm:^4.0.6"
+    https-proxy-agent: "npm:^5.0.1"
+  checksum: 10c0/2a77b3eafb1499abc60edb3b506f572f17bfccaade4100d96c3a8a1589e907e65c0b26525cff1e9ecb125508cfe8118015ba5ad895b2edcb0884d9e9cef12fda
+  languageName: node
+  linkType: hard
+
+"axios@npm:^1.18.1, axios@npm:^1.6.7":
   version: 1.22.0
   resolution: "axios@npm:1.22.0"
   dependencies:
@@ -8365,17 +8376,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"babel-plugin-remove-graphql-queries@npm:^5.16.0":
-  version: 5.16.0
-  resolution: "babel-plugin-remove-graphql-queries@npm:5.16.0"
+"babel-plugin-remove-graphql-queries@npm:^5.16.1":
+  version: 5.16.1
+  resolution: "babel-plugin-remove-graphql-queries@npm:5.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     "@babel/types": "npm:^7.20.7"
-    gatsby-core-utils: "npm:^4.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
   peerDependencies:
     "@babel/core": ^7.0.0
     gatsby: ^5.0.0-next
-  checksum: 10c0/f6b4d2ee84b2ea5f41012ca39b815c5c77c3297b095201ab63e6448e86230571f978d5073c40752d1a79be839aee2203f2f77d419c3927aa5662c8bb9de93cd7
+  checksum: 10c0/ca93b0f19f5779afe32224ab80218ea7631662e8978d2e3234fe36426381cd2f6451de3df88afb9988d3371c1690506d3c52ed7fe0fd7ee17b25ad8172a5d58c
   languageName: node
   linkType: hard
 
@@ -8455,9 +8466,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"babel-preset-gatsby-package@npm:3.16.0":
-  version: 3.16.0
-  resolution: "babel-preset-gatsby-package@npm:3.16.0"
+"babel-preset-gatsby-package@npm:3.16.1":
+  version: 3.16.1
+  resolution: "babel-preset-gatsby-package@npm:3.16.1"
   dependencies:
     "@babel/plugin-proposal-nullish-coalescing-operator": "npm:^7.18.6"
     "@babel/plugin-proposal-optional-chaining": "npm:^7.20.7"
@@ -8473,13 +8484,13 @@ __metadata:
     core-js: "npm:^3.31.0"
   peerDependencies:
     "@babel/core": ^7.11.6
-  checksum: 10c0/ed1ae0dc092e3023c9e07e0001b7a895274c667edd02f35f33f8016930c5d2af6e8f7e96963e304b4c0ba0ac173400625294457857b624eddd8bc9ab94869922
+  checksum: 10c0/8b81ad9782b93bbd5e7346321b124d11b5a95c6183c8455a6e33222efdc1d1d0087a8c96c07d25203c54cc701ff715485014ff43759d27d21a76bd666687d7b6
   languageName: node
   linkType: hard
 
-"babel-preset-gatsby@npm:3.16.0, babel-preset-gatsby@npm:^3.16.0":
-  version: 3.16.0
-  resolution: "babel-preset-gatsby@npm:3.16.0"
+"babel-preset-gatsby@npm:3.16.1, babel-preset-gatsby@npm:^3.16.1":
+  version: 3.16.1
+  resolution: "babel-preset-gatsby@npm:3.16.1"
   dependencies:
     "@babel/plugin-proposal-class-properties": "npm:^7.18.6"
     "@babel/plugin-proposal-nullish-coalescing-operator": "npm:^7.18.6"
@@ -8494,12 +8505,12 @@ __metadata:
     babel-plugin-dynamic-import-node: "npm:^2.3.3"
     babel-plugin-macros: "npm:^3.1.0"
     babel-plugin-transform-react-remove-prop-types: "npm:^0.4.24"
-    gatsby-core-utils: "npm:^4.16.0"
-    gatsby-legacy-polyfills: "npm:^3.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
+    gatsby-legacy-polyfills: "npm:^3.16.1"
   peerDependencies:
     "@babel/core": ^7.11.6
     core-js: ^3.0.0
-  checksum: 10c0/1d9ac5b9bad85172d98cb51c44098bdbe0666429e443f8568da6afab9d4a90199b01f85d3765a3983ac692b4a7b27a75a7fb5029c5eb69912b28b929f9a95984
+  checksum: 10c0/8f816c71bfe7a489b1dd5b9db2d8fea90c67a9617b812f4262ce726d5452abe779ff62d860e54ef0a667320eaaf5e32bee6781164dd4b0c33cecdec95cb1e0d4
   languageName: node
   linkType: hard
 
@@ -9161,17 +9172,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ci-info@npm:2.0.0, ci-info@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "ci-info@npm:2.0.0"
-  checksum: 10c0/8c5fa3830a2bcee2b53c2e5018226f0141db9ec9f7b1e27a5c57db5512332cde8a0beb769bcbaf0d8775a78afbf2bb841928feca4ea6219638a5b088f9884b46
-  languageName: node
-  linkType: hard
-
-"ci-info@npm:^4.2.0":
+"ci-info@npm:4.4.0, ci-info@npm:^4.2.0":
   version: 4.4.0
   resolution: "ci-info@npm:4.4.0"
   checksum: 10c0/44156201545b8dde01aa8a09ee2fe9fc7a73b1bef9adbd4606c9f61c8caeeb73fb7a575c88b0443f7b4edb5ee45debaa59ed54ba5f99698339393ca01349eb3a
+  languageName: node
+  linkType: hard
+
+"ci-info@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "ci-info@npm:2.0.0"
+  checksum: 10c0/8c5fa3830a2bcee2b53c2e5018226f0141db9ec9f7b1e27a5c57db5512332cde8a0beb769bcbaf0d8775a78afbf2bb841928feca4ea6219638a5b088f9884b46
   languageName: node
   linkType: hard
 
@@ -9209,17 +9220,6 @@ __metadata:
   version: 3.0.0
   resolution: "cli-width@npm:3.0.0"
   checksum: 10c0/125a62810e59a2564268c80fdff56c23159a7690c003e34aeb2e68497dccff26911998ff49c33916fcfdf71e824322cc3953e3f7b48b27267c7a062c81348a9a
-  languageName: node
-  linkType: hard
-
-"clipboardy@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "clipboardy@npm:4.0.0"
-  dependencies:
-    execa: "npm:^8.0.1"
-    is-wsl: "npm:^3.1.0"
-    is64bit: "npm:^2.0.0"
-  checksum: 10c0/02bb5f3d0a772bd84ec26a3566c72c2319a9f3b4cb8338370c3bffcf0073c80b834abe1a6945bea4f2cbea28e1627a975aaac577e3f61a868d924ce79138b041
   languageName: node
   linkType: hard
 
@@ -9635,14 +9635,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"create-gatsby@npm:^3.16.0":
-  version: 3.16.0
-  resolution: "create-gatsby@npm:3.16.0"
+"create-gatsby@npm:^3.16.1":
+  version: 3.16.1
+  resolution: "create-gatsby@npm:3.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
   bin:
     create-gatsby: cli.js
-  checksum: 10c0/463e6c208358d9a48f49411cba038262cfc40ff6764846ca833e6ccc691dc8af5e05c17ce2cc4414053a664671987f57c1627078253474470735d343ddcc872e
+  checksum: 10c0/0b0eebefc649c1448150a2af0c4152090b121d7da2f05fda225328aeb58b88fd6d31de545be1dd2ce29908141175d6d9392126d02582f65172fc287cff525ab3
   languageName: node
   linkType: hard
 
@@ -9770,7 +9770,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"css-select@npm:^4.1.3, css-select@npm:^4.2.1":
+"css-select@npm:^4.1.3":
   version: 4.3.0
   resolution: "css-select@npm:4.3.0"
   dependencies:
@@ -11540,23 +11540,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"execa@npm:^8.0.1":
-  version: 8.0.1
-  resolution: "execa@npm:8.0.1"
-  dependencies:
-    cross-spawn: "npm:^7.0.3"
-    get-stream: "npm:^8.0.1"
-    human-signals: "npm:^5.0.0"
-    is-stream: "npm:^3.0.0"
-    merge-stream: "npm:^2.0.0"
-    npm-run-path: "npm:^5.1.0"
-    onetime: "npm:^6.0.0"
-    signal-exit: "npm:^4.1.0"
-    strip-final-newline: "npm:^3.0.0"
-  checksum: 10c0/2c52d8775f5bf103ce8eec9c7ab3059909ba350a5164744e9947ed14a53f51687c040a250bda833f906d1283aa8803975b84e6c8f7a7c42f99dc8ef80250d1af
-  languageName: node
-  linkType: hard
-
 "exit-x@npm:^0.2.2":
   version: 0.2.2
   resolution: "exit-x@npm:0.2.2"
@@ -12178,9 +12161,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby-cli@npm:5.16.0, gatsby-cli@npm:^5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-cli@npm:5.16.0"
+"gatsby-cli@npm:5.16.1, gatsby-cli@npm:^5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-cli@npm:5.16.1"
   dependencies:
     "@babel/code-frame": "npm:^7.18.6"
     "@babel/core": "npm:^7.20.12"
@@ -12195,15 +12178,14 @@ __metadata:
     better-opn: "npm:^2.1.1"
     boxen: "npm:^5.1.2"
     chalk: "npm:^4.1.2"
-    clipboardy: "npm:^4.0.0"
     common-tags: "npm:^1.8.2"
     convert-hrtime: "npm:^3.0.0"
-    create-gatsby: "npm:^3.16.0"
+    create-gatsby: "npm:^3.16.1"
     envinfo: "npm:^7.10.0"
     execa: "npm:^5.1.1"
     fs-exists-cached: "npm:^1.0.0"
     fs-extra: "npm:^11.2.0"
-    gatsby-core-utils: "npm:^4.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
     hosted-git-info: "npm:^3.0.8"
     is-valid-path: "npm:^0.1.1"
     joi: "npm:^17.9.2"
@@ -12219,21 +12201,22 @@ __metadata:
     signal-exit: "npm:^3.0.7"
     stack-trace: "npm:^0.0.10"
     strip-ansi: "npm:^6.0.1"
+    tinyclip: "npm:^0.1.12"
     yargs: "npm:^15.4.1"
     yoga-layout-prebuilt: "npm:^1.10.0"
     yurnalist: "npm:^2.1.0"
   bin:
     gatsby: cli.js
-  checksum: 10c0/4a511a3ce3d25c7bdb6726e87c96aebb48c45046f035ac0c75711c60f10c6b3808fb5a65ad6a2db01a0f33b69e517b72f6774172f41e685e7f72b02bcb0035d4
+  checksum: 10c0/c71216c6bbea18f5091c23ad61f44d0e664c1a477d75df85ea8ae3ef089d5955323d7e394fbf2a683e29470b32288941f6dfffacf5d999a575b17c3dee18c109
   languageName: node
   linkType: hard
 
-"gatsby-core-utils@npm:^4.16.0":
-  version: 4.16.0
-  resolution: "gatsby-core-utils@npm:4.16.0"
+"gatsby-core-utils@npm:^4.16.1":
+  version: 4.16.1
+  resolution: "gatsby-core-utils@npm:4.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
-    ci-info: "npm:2.0.0"
+    ci-info: "npm:4.4.0"
     configstore: "npm:^5.0.1"
     fastq: "npm:^1.15.0"
     file-type: "npm:^16.5.4"
@@ -12248,63 +12231,63 @@ __metadata:
     resolve-from: "npm:^5.0.0"
     tmp: "npm:^0.2.1"
     xdg-basedir: "npm:^4.0.0"
-  checksum: 10c0/eaf680f3caf8ac7a47d6a4830271137aebb044b2553df3e7338817205f65f3fb1171462cf8e164a8723dd50b88b76615c2839c3268c25118fb6f1de015983404
+  checksum: 10c0/dca478598f4b51e093be1b75ce02fad63d5d29fc1ea8e2a19be4a134d5e89a33cc4576b40fd1da2523e55b04b43943e1e279b19818f589d12c005fe47f6a8051
   languageName: node
   linkType: hard
 
-"gatsby-graphiql-explorer@npm:^3.16.0":
-  version: 3.16.0
-  resolution: "gatsby-graphiql-explorer@npm:3.16.0"
-  checksum: 10c0/e9f6ab8f69f043a50bb739e939328ec7f0ce1e697a3c53f8eb1b7dda02bc5e43fd43b95737fbcc9374ecb3b4256477a216ada3f3b8c5092a4f82afe3fbd9c5b5
+"gatsby-graphiql-explorer@npm:^3.16.1":
+  version: 3.16.1
+  resolution: "gatsby-graphiql-explorer@npm:3.16.1"
+  checksum: 10c0/b1b990ca5273bb975e59d2efbb199b83f1ed4fd09d12703ae66f464109404ffbabd21d1c820f67d1347257a7b439d47d74c74bdd063a7df80948b68b4bdc76c1
   languageName: node
   linkType: hard
 
-"gatsby-legacy-polyfills@npm:^3.16.0":
-  version: 3.16.0
-  resolution: "gatsby-legacy-polyfills@npm:3.16.0"
+"gatsby-legacy-polyfills@npm:^3.16.1":
+  version: 3.16.1
+  resolution: "gatsby-legacy-polyfills@npm:3.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     core-js-compat: "npm:3.31.0"
-  checksum: 10c0/d10977844a022df308026aad9225b6aeaddbfcdb032b7502dab0e0eebf0c087a961064075188832ac2e1f4748dbff7f8f94453994d3f8cb9c8babb4d8621bca4
+  checksum: 10c0/f4893d08ae1ab03b6a76d220abd16dc8d3839bfcc2558e617e806bf3e7c272a9cd946d98f45bc16e6e77b187629a096a1c066bcfaef2453e049883852a912d7b
   languageName: node
   linkType: hard
 
-"gatsby-link@npm:^5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-link@npm:5.16.0"
+"gatsby-link@npm:^5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-link@npm:5.16.1"
   dependencies:
     "@types/reach__router": "npm:^1.3.10"
-    gatsby-page-utils: "npm:^3.16.0"
+    gatsby-page-utils: "npm:^3.16.1"
     prop-types: "npm:^15.8.1"
   peerDependencies:
     "@gatsbyjs/reach-router": ^2.0.0
     react: ^18.0.0 || ^19.0.0 || ^0.0.0
     react-dom: ^18.0.0 || ^19.0.0 || ^0.0.0
-  checksum: 10c0/9d1b1f521a4cb36b89d2a524474f0eee1cc8ab1b097528a8d736e6102bcd712e32a6fd9319b1f2e87e342f1fdc8d5f44635e37ec892841d3dd0d08848d8003a7
+  checksum: 10c0/34e59a8091feb75778d6d0176d71a2c7d579e1cc2381ca532a2beb3472262b75e6ccf79dccd2df30215d5406b5bfa0477ab4af55514ec447cab4c704224bbf0b
   languageName: node
   linkType: hard
 
-"gatsby-page-utils@npm:^3.16.0":
-  version: 3.16.0
-  resolution: "gatsby-page-utils@npm:3.16.0"
+"gatsby-page-utils@npm:^3.16.1":
+  version: 3.16.1
+  resolution: "gatsby-page-utils@npm:3.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     bluebird: "npm:^3.7.2"
     chokidar: "npm:^3.6.0"
     fs-exists-cached: "npm:^1.0.0"
-    gatsby-core-utils: "npm:^4.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
     glob: "npm:^7.2.3"
     lodash: "npm:^4.17.21"
     micromatch: "npm:^4.0.5"
-  checksum: 10c0/899477625c4eb2653a69259633013c956e9b8a8f118d862257edb0334e3e985a878fd511a30396c390afbe54a2b5c128f05f3623f7fb4901da8d934b52728db1
+  checksum: 10c0/56761d9f79ff3a00a25351b617b45947744d1429d1bfe2539cbf29a625f7f948b0e728377bcbbb713f0b1cd1facf34ea76c9f7b44d2c40e1922622c601466cd9
   languageName: node
   linkType: hard
 
-"gatsby-parcel-config@npm:1.16.0":
-  version: 1.16.0
-  resolution: "gatsby-parcel-config@npm:1.16.0"
+"gatsby-parcel-config@npm:1.16.1":
+  version: 1.16.1
+  resolution: "gatsby-parcel-config@npm:1.16.1"
   dependencies:
-    "@gatsbyjs/parcel-namer-relative-to-cwd": "npm:^2.16.0"
+    "@gatsbyjs/parcel-namer-relative-to-cwd": "npm:2.16.1"
     "@parcel/bundler-default": "npm:2.8.3"
     "@parcel/compressor-raw": "npm:2.8.3"
     "@parcel/namer-default": "npm:2.8.3"
@@ -12318,7 +12301,7 @@ __metadata:
     "@parcel/transformer-json": "npm:2.8.3"
   peerDependencies:
     "@parcel/core": ^2.0.0
-  checksum: 10c0/a6e1b9052ed34d23ce93691ec4477f31116b467298eb31b47b1aec8714192c386cebdd554285411fa2891503f97fbd5840dde49a00a2423d18a4c23546f5c3d7
+  checksum: 10c0/2c45531c7a5c28823ca7e6651b53657f39d4f05da23b89d20271e0d1911f6671a59ac6cee91d082183e74d3b3f47cfaf56213bd8e9e45bcaea2ddbfb16040132
   languageName: node
   linkType: hard
 
@@ -12334,14 +12317,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby-plugin-canonical-urls@npm:5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-plugin-canonical-urls@npm:5.16.0"
+"gatsby-plugin-canonical-urls@npm:5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-plugin-canonical-urls@npm:5.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
   peerDependencies:
     gatsby: ^5.0.0-next
-  checksum: 10c0/b71ec6f80129cfed93a4f2858f3403436c4ece7a54b4158db4ff6487971b5cf0e3fc18638e315434b54b602ce7cc5a92a24b572ceacacedacfac7573807da593
+  checksum: 10c0/6c4d966462c218203d78a776ade2381fd14527baace1b540a8a328bc06b7a57f6076348c8effcccddf8413037d05d00ba53bcc2db0e212814f84507b49f94886
   languageName: node
   linkType: hard
 
@@ -12356,22 +12339,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby-plugin-image@npm:3.16.0":
-  version: 3.16.0
-  resolution: "gatsby-plugin-image@npm:3.16.0"
+"gatsby-plugin-image@npm:3.16.1":
+  version: 3.16.1
+  resolution: "gatsby-plugin-image@npm:3.16.1"
   dependencies:
     "@babel/code-frame": "npm:^7.18.6"
     "@babel/parser": "npm:^7.20.13"
     "@babel/runtime": "npm:^7.20.13"
     "@babel/traverse": "npm:^7.20.13"
     babel-jsx-utils: "npm:^1.1.0"
-    babel-plugin-remove-graphql-queries: "npm:^5.16.0"
+    babel-plugin-remove-graphql-queries: "npm:^5.16.1"
     camelcase: "npm:^6.3.0"
     chokidar: "npm:^3.6.0"
     common-tags: "npm:^1.8.2"
     fs-extra: "npm:^11.2.0"
-    gatsby-core-utils: "npm:^4.16.0"
-    gatsby-plugin-utils: "npm:^4.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
+    gatsby-plugin-utils: "npm:^4.16.1"
     objectFitPolyfill: "npm:^2.3.5"
     prop-types: "npm:^15.8.1"
   peerDependencies:
@@ -12386,25 +12369,25 @@ __metadata:
       optional: true
     gatsby-source-filesystem:
       optional: true
-  checksum: 10c0/55e8d937332667131c96a756dd76830df3467528f3d9fa5120572a7e2d1072511ad2f200c50c1f5dcd28670fd4a7ee28c8d5c31d477f4ad397ca82ab479d7330
+  checksum: 10c0/340ee8aad8858a9f680b3d19c28eadf51739d153b582511ff594c7f70b03aa332395859f427336932e9e2722dc7d28976e8f08dba7644a3f447c1d4973801e6c
   languageName: node
   linkType: hard
 
-"gatsby-plugin-nprogress@npm:5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-plugin-nprogress@npm:5.16.0"
+"gatsby-plugin-nprogress@npm:5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-plugin-nprogress@npm:5.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     accessible-nprogress: "npm:^2.1.2"
   peerDependencies:
     gatsby: ^5.0.0-next
-  checksum: 10c0/f518718d4949cdd51d092b5c4416519d93bebfd3b7cb7908fe0cc17953ff908a81ecc44e4e40d12be436dca54493cc7f566bff287689d6fb861de6eff86260a8
+  checksum: 10c0/4ba76623d0a46a5ac78dcbc77dd2609647cc6ebc86163b4cf395897f2d5efc4d636ea6f80ffe606e4f28cd56ca5778139bc2128db1678df9e724f20412600f34
   languageName: node
   linkType: hard
 
-"gatsby-plugin-page-creator@npm:^5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-plugin-page-creator@npm:5.16.0"
+"gatsby-plugin-page-creator@npm:^5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-plugin-page-creator@npm:5.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     "@babel/traverse": "npm:^7.20.13"
@@ -12412,39 +12395,39 @@ __metadata:
     chokidar: "npm:^3.6.0"
     fs-exists-cached: "npm:^1.0.0"
     fs-extra: "npm:^11.2.0"
-    gatsby-core-utils: "npm:^4.16.0"
-    gatsby-page-utils: "npm:^3.16.0"
-    gatsby-plugin-utils: "npm:^4.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
+    gatsby-page-utils: "npm:^3.16.1"
+    gatsby-plugin-utils: "npm:^4.16.1"
     globby: "npm:^11.1.0"
     lodash: "npm:^4.17.21"
   peerDependencies:
     gatsby: ^5.0.0-next
-  checksum: 10c0/5ca0509ecc37687a15ab744e5fca9547072a832225ea3e9bee2d79abe86299b1dee7f2c5b0061c63505aa0d1dda7c93a56da9215a82f1dcc9bb6ddc5080f9e15
+  checksum: 10c0/f49f34503d214990c6ddf7facac4aa327cea595c86cf315571888db00a96d3e54c5a2c148e2e00f6bdb0aa262de99119fe87345d217791f2fcde717db8d9eb55
   languageName: node
   linkType: hard
 
-"gatsby-plugin-postcss@npm:6.16.0":
-  version: 6.16.0
-  resolution: "gatsby-plugin-postcss@npm:6.16.0"
+"gatsby-plugin-postcss@npm:6.16.1":
+  version: 6.16.1
+  resolution: "gatsby-plugin-postcss@npm:6.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     postcss-loader: "npm:^7.3.4"
   peerDependencies:
     gatsby: ^5.0.0-next
     postcss: ^8.0.5
-  checksum: 10c0/77f0b83c6a50508e7f70293fba9fc926f0409e38f8537556fc2fd18a06faa977bfda13e3bed484b5fcb5ed41d9b5e4c1842ddd2bd29d61c8cf892f55e91c1039
+  checksum: 10c0/99be04e0d519297766aeda421a4fb0ac3aad08e8ef7859b783d8c330c96f6c552e265505e22e72c4bcddd249ce5e631901fbf70d68e1d91944f1e710e3eb32d5
   languageName: node
   linkType: hard
 
-"gatsby-plugin-react-helmet@npm:6.16.0":
-  version: 6.16.0
-  resolution: "gatsby-plugin-react-helmet@npm:6.16.0"
+"gatsby-plugin-react-helmet@npm:6.16.1":
+  version: 6.16.1
+  resolution: "gatsby-plugin-react-helmet@npm:6.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
   peerDependencies:
     gatsby: ^5.0.0-next
     react-helmet: ^5.1.3 || ^6.0.0
-  checksum: 10c0/a57b66946932c2c47873f982635c3090833968db736e93dae1606d09652a99c49ecb14ef120ebabdd6644314f8dd930ed0dd9bb5a55de5fd1ebe27b95dc70db8
+  checksum: 10c0/f496bca5a4df2fa7ff750a99265fb4467049442e65e5f46719665494faa57059dd68db38c31e861968016a1fcb75cf2509b525d87aa25b4499a2697c8cca58f3
   languageName: node
   linkType: hard
 
@@ -12460,9 +12443,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby-plugin-sharp@npm:5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-plugin-sharp@npm:5.16.0"
+"gatsby-plugin-sharp@npm:5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-plugin-sharp@npm:5.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     async: "npm:^3.2.5"
@@ -12470,21 +12453,21 @@ __metadata:
     debug: "npm:^4.3.4"
     filenamify: "npm:^4.3.0"
     fs-extra: "npm:^11.2.0"
-    gatsby-core-utils: "npm:^4.16.0"
-    gatsby-plugin-utils: "npm:^4.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
+    gatsby-plugin-utils: "npm:^4.16.1"
     lodash: "npm:^4.17.21"
     probe-image-size: "npm:^7.2.3"
     semver: "npm:^7.5.3"
     sharp: "npm:^0.32.6"
   peerDependencies:
     gatsby: ^5.0.0-next
-  checksum: 10c0/13fd0c360c5e6b5fa8377a2c0265e3802dc540dc11c4902b55beb3ce3e6a5b4693878dc10c27311bc738b31451b4973ba9755e680edcbf361e618e220d85bd97
+  checksum: 10c0/08cc669b1bfee26193615d1bff791b4428071fcf9a4efda4c7c536a306666668694544ca286aef0b13b5e8491462fa152f3d92a941d11da34568e0156c45aa6f
   languageName: node
   linkType: hard
 
-"gatsby-plugin-sitemap@npm:6.16.0":
-  version: 6.16.0
-  resolution: "gatsby-plugin-sitemap@npm:6.16.0"
+"gatsby-plugin-sitemap@npm:6.16.1":
+  version: 6.16.1
+  resolution: "gatsby-plugin-sitemap@npm:6.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     common-tags: "npm:^1.8.2"
@@ -12494,13 +12477,13 @@ __metadata:
     gatsby: ^5.0.0-next
     react: ^18.0.0 || ^19.0.0 || ^0.0.0
     react-dom: ^18.0.0 || ^19.0.0 || ^0.0.0
-  checksum: 10c0/471a5792d85c13063bf9cf03fc30951c1c2c5b9bab2dc5bc424a7343de2fa0b250f1a1300906f5ae6d4c93d0257c29c933b48361150b844f0c1a0e02e9d05b0b
+  checksum: 10c0/1731863e5061d8ca4a2c555b890d76ecc3c34f6cc600c2a553b3f0f4bb878bff0e5c1903927d62da607d71448944b01345023be3ca7327af8cd53a4a0aac8d2f
   languageName: node
   linkType: hard
 
-"gatsby-plugin-typescript@npm:^5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-plugin-typescript@npm:5.16.0"
+"gatsby-plugin-typescript@npm:^5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-plugin-typescript@npm:5.16.1"
   dependencies:
     "@babel/core": "npm:^7.20.12"
     "@babel/plugin-proposal-nullish-coalescing-operator": "npm:^7.18.6"
@@ -12508,22 +12491,22 @@ __metadata:
     "@babel/plugin-proposal-optional-chaining": "npm:^7.20.7"
     "@babel/preset-typescript": "npm:^7.18.6"
     "@babel/runtime": "npm:^7.20.13"
-    babel-plugin-remove-graphql-queries: "npm:^5.16.0"
+    babel-plugin-remove-graphql-queries: "npm:^5.16.1"
   peerDependencies:
     gatsby: ^5.0.0-next
-  checksum: 10c0/2df999f216daa7ae596c19b1a86457376e90ca2c1c21f4d766a24fd09ba5a579845ec7cd5431a19d75201d0994e629483ceb760eda0dfee5b891584d9e084f0d
+  checksum: 10c0/baaa7357c93b26e094f76cf6d8b1688d06c20c60876fb4793c1c0a188756630b2a8ce95ab3ed7cdb209eee45db674e0196eb5eca352e418926310871e47cb0bd
   languageName: node
   linkType: hard
 
-"gatsby-plugin-utils@npm:^4.16.0":
-  version: 4.16.0
-  resolution: "gatsby-plugin-utils@npm:4.16.0"
+"gatsby-plugin-utils@npm:^4.16.1":
+  version: 4.16.1
+  resolution: "gatsby-plugin-utils@npm:4.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     fastq: "npm:^1.16.0"
     fs-extra: "npm:^11.2.0"
-    gatsby-core-utils: "npm:^4.16.0"
-    gatsby-sharp: "npm:^1.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
+    gatsby-sharp: "npm:^1.16.1"
     graphql-compose: "npm:^9.0.10"
     import-from: "npm:^4.0.0"
     joi: "npm:^17.11.0"
@@ -12531,13 +12514,13 @@ __metadata:
   peerDependencies:
     gatsby: ^5.0.0-next
     graphql: ^16.0.0
-  checksum: 10c0/683a9b7de1e4278433f5121a81214f5dfa95366525180b51be2f24e92532f07f33922991f76ca9d4d3dd9c7b75afe5ad2e0994deb0512d7f285ab7cf9bcb6ad7
+  checksum: 10c0/9fb3e6a01042da849f0fe5a900eef435be70698cccaaa2f1e53ebdcd18cb40ff9b531443814ae1e06b395b8afbca5b212d6101b27ef9e4d4d20f1b671a6868d1
   languageName: node
   linkType: hard
 
-"gatsby-react-router-scroll@npm:^6.16.0":
-  version: 6.16.0
-  resolution: "gatsby-react-router-scroll@npm:6.16.0"
+"gatsby-react-router-scroll@npm:^6.16.1":
+  version: 6.16.1
+  resolution: "gatsby-react-router-scroll@npm:6.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     prop-types: "npm:^15.8.1"
@@ -12545,7 +12528,7 @@ __metadata:
     "@gatsbyjs/reach-router": ^2.0.0
     react: ^18.0.0 || ^19.0.0 || ^0.0.0
     react-dom: ^18.0.0 || ^19.0.0 || ^0.0.0
-  checksum: 10c0/9b75c2038d9a6e66d759e879f457639d8602742e67e2a85ffcbc31e63c6aaa2f0debee73b3cd38c692434c94629132d8d3bcc305bf94efcadd1dfa08afc6d2ee
+  checksum: 10c0/30cf645414dbe6c904fb793608a05b7e47f13cc69ab9e899a10052444a48515513d0efe07ef10fd3cf9eabb9747dc33b98521bb203d8c398e20b19645acb543e
   languageName: node
   linkType: hard
 
@@ -12556,91 +12539,91 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby-script@npm:^2.16.0":
-  version: 2.16.0
-  resolution: "gatsby-script@npm:2.16.0"
+"gatsby-script@npm:^2.16.1":
+  version: 2.16.1
+  resolution: "gatsby-script@npm:2.16.1"
   peerDependencies:
     "@gatsbyjs/reach-router": ^2.0.0
     react: ^18.0.0 || ^19.0.0 || ^0.0.0
     react-dom: ^18.0.0 || ^19.0.0 || ^0.0.0
-  checksum: 10c0/0b50afb2d65405d26898989ebbee2672dc519eb4813a327e81d12ffa3b81a1eb8b41a57fe43bc7ae7d22280a826446c6303dec717acd92aa6aa6b7006e537a10
+  checksum: 10c0/9a0a91fde4b42d0a89a4249a373c425c8e92f30084a197f25d164a6b032c57508af6058d75288cff3f8081334069cdad109f0e4c7b922a913de5f22efe25325f
   languageName: node
   linkType: hard
 
-"gatsby-sharp@npm:^1.16.0":
-  version: 1.16.0
-  resolution: "gatsby-sharp@npm:1.16.0"
+"gatsby-sharp@npm:^1.16.1":
+  version: 1.16.1
+  resolution: "gatsby-sharp@npm:1.16.1"
   dependencies:
     sharp: "npm:^0.32.6"
-  checksum: 10c0/2e2200c0f4620c255c2ea970a2599e3aa492472cea4db5710160debd0fd9558b5fb5502d8007852302e67de44c77f420a58ea28fa957179b9cb85abc7ed08d33
+  checksum: 10c0/04314e31a61245757552ab9594f5d8488c5ff82f7a8cb09862e5e97af255f74e14beec7002e1b073f3090069fb1103ffc0b5e22f106f38eae3568551b2748ac1
   languageName: node
   linkType: hard
 
-"gatsby-source-filesystem@npm:5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-source-filesystem@npm:5.16.0"
+"gatsby-source-filesystem@npm:5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-source-filesystem@npm:5.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     chokidar: "npm:^3.6.0"
     file-type: "npm:^16.5.4"
     fs-extra: "npm:^11.2.0"
-    gatsby-core-utils: "npm:^4.16.0"
+    gatsby-core-utils: "npm:^4.16.1"
     mime: "npm:^3.0.0"
     pretty-bytes: "npm:^5.6.0"
     valid-url: "npm:^1.0.9"
     xstate: "npm:^4.38.0"
   peerDependencies:
     gatsby: ^5.0.0-next
-  checksum: 10c0/98d746ff145862d961be7310b78dcd6473da4f2abfa87841b9e5038e15f3bffae8de5803b000fdd9f75675bcd7a3865f8973ec04143b40f94dfd5b5dcb13a60a
+  checksum: 10c0/6246938b909b634355044f70bf965619aeee56bb3fd068251b1eed88690972b5e745f8417b8bd4499baf64e996f2edb37a44dfbe2790254464291501a59ceda0
   languageName: node
   linkType: hard
 
-"gatsby-transformer-asciidoc@npm:4.16.0":
-  version: 4.16.0
-  resolution: "gatsby-transformer-asciidoc@npm:4.16.0"
+"gatsby-transformer-asciidoc@npm:4.16.1":
+  version: 4.16.1
+  resolution: "gatsby-transformer-asciidoc@npm:4.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     asciidoctor: "npm:^2.2.6"
   peerDependencies:
     gatsby: ^5.0.0-next
-  checksum: 10c0/53b202bafa32dfa62c91f7149a79684b488899eb1fa2a2d3709d900de25ea1da646cab53ab2d1674409f78e00973de4592dc294a458244df1fc76289dc1909f3
+  checksum: 10c0/c49606dc9302d1cdcd37662605bf9d8d6c566c0ef1426e3826c8c0a91bf017580a89be05abb7a4daef69a62279170ae9f78cd975a7d6271f714286720df5dfd5
   languageName: node
   linkType: hard
 
-"gatsby-transformer-sharp@npm:5.16.0":
-  version: 5.16.0
-  resolution: "gatsby-transformer-sharp@npm:5.16.0"
+"gatsby-transformer-sharp@npm:5.16.1":
+  version: 5.16.1
+  resolution: "gatsby-transformer-sharp@npm:5.16.1"
   dependencies:
     "@babel/runtime": "npm:^7.20.13"
     bluebird: "npm:^3.7.2"
     common-tags: "npm:^1.8.2"
     fs-extra: "npm:^11.2.0"
-    gatsby-plugin-utils: "npm:^4.16.0"
+    gatsby-plugin-utils: "npm:^4.16.1"
     probe-image-size: "npm:^7.2.3"
     semver: "npm:^7.5.3"
     sharp: "npm:^0.32.6"
   peerDependencies:
     gatsby: ^5.0.0-next
     gatsby-plugin-sharp: ^5.0.0-next
-  checksum: 10c0/6452f18b75d70451dec5151b9be301c7e00d04384587c9762ceb9efd43633fdf64861c61aea5a6a5ad965ca61723c5bb0b49e8be1cda06f0ea04d1d50f042c06
+  checksum: 10c0/f939fe3049baa1a7f6ad2e8e8d58b2739eca1ccb06ba09a23b9d4607b7573911182f3c7e00f7d4c02f0687984b9f9740f3bafc514864d7a3d48819730824e6b5
   languageName: node
   linkType: hard
 
-"gatsby-worker@npm:^2.16.0":
-  version: 2.16.0
-  resolution: "gatsby-worker@npm:2.16.0"
+"gatsby-worker@npm:^2.16.1":
+  version: 2.16.1
+  resolution: "gatsby-worker@npm:2.16.1"
   dependencies:
     "@babel/core": "npm:^7.20.12"
     "@babel/runtime": "npm:^7.20.13"
     fs-extra: "npm:^11.2.0"
     signal-exit: "npm:^3.0.7"
-  checksum: 10c0/b7d2a6807a818c27f970f91521401492630f22109e70cdcf47c2ddd11847e07db5f6715b2963046227e3a5e31771562e90023de9b23fb9dd5ac9978b3d4d0879
+  checksum: 10c0/8624389f1e1671e9c0be5db6f905dd3bb8bb223ceb5b0de3f9eb0282699ef8fb0777bfcbf10fcab7e738fda445b5c09a5716a77a3498c6a7447e4cafbb6af07d
   languageName: node
   linkType: hard
 
-"gatsby@npm:5.16.1":
-  version: 5.16.1
-  resolution: "gatsby@npm:5.16.1"
+"gatsby@npm:5.16.2":
+  version: 5.16.2
+  resolution: "gatsby@npm:5.16.2"
   dependencies:
     "@babel/code-frame": "npm:^7.18.6"
     "@babel/core": "npm:^7.20.12"
@@ -12676,13 +12659,13 @@ __metadata:
     address: "npm:1.2.2"
     anser: "npm:^2.1.1"
     autoprefixer: "npm:^10.4.14"
-    axios: "npm:^1.6.4"
+    axios: "npm:^1.13.5"
     babel-jsx-utils: "npm:^1.1.0"
     babel-loader: "npm:^8.3.0"
     babel-plugin-add-module-exports: "npm:^1.0.4"
     babel-plugin-dynamic-import-node: "npm:^2.3.3"
-    babel-plugin-remove-graphql-queries: "npm:^5.16.0"
-    babel-preset-gatsby: "npm:^3.16.0"
+    babel-plugin-remove-graphql-queries: "npm:^5.16.1"
+    babel-preset-gatsby: "npm:^3.16.1"
     better-opn: "npm:^2.1.1"
     bluebird: "npm:^3.7.2"
     body-parser: "npm:^2.2.2"
@@ -12723,20 +12706,20 @@ __metadata:
     find-cache-dir: "npm:^3.3.2"
     fs-exists-cached: "npm:1.0.0"
     fs-extra: "npm:^11.2.0"
-    gatsby-cli: "npm:^5.16.0"
-    gatsby-core-utils: "npm:^4.16.0"
-    gatsby-graphiql-explorer: "npm:^3.16.0"
-    gatsby-legacy-polyfills: "npm:^3.16.0"
-    gatsby-link: "npm:^5.16.0"
-    gatsby-page-utils: "npm:^3.16.0"
-    gatsby-parcel-config: "npm:1.16.0"
-    gatsby-plugin-page-creator: "npm:^5.16.0"
-    gatsby-plugin-typescript: "npm:^5.16.0"
-    gatsby-plugin-utils: "npm:^4.16.0"
-    gatsby-react-router-scroll: "npm:^6.16.0"
-    gatsby-script: "npm:^2.16.0"
-    gatsby-sharp: "npm:^1.16.0"
-    gatsby-worker: "npm:^2.16.0"
+    gatsby-cli: "npm:^5.16.1"
+    gatsby-core-utils: "npm:^4.16.1"
+    gatsby-graphiql-explorer: "npm:^3.16.1"
+    gatsby-legacy-polyfills: "npm:^3.16.1"
+    gatsby-link: "npm:^5.16.1"
+    gatsby-page-utils: "npm:^3.16.1"
+    gatsby-parcel-config: "npm:1.16.1"
+    gatsby-plugin-page-creator: "npm:^5.16.1"
+    gatsby-plugin-typescript: "npm:^5.16.1"
+    gatsby-plugin-utils: "npm:^4.16.1"
+    gatsby-react-router-scroll: "npm:^6.16.1"
+    gatsby-script: "npm:^2.16.1"
+    gatsby-sharp: "npm:^1.16.1"
+    gatsby-worker: "npm:^2.16.1"
     glob: "npm:^7.2.3"
     globby: "npm:^11.1.0"
     got: "npm:^11.8.6"
@@ -12745,13 +12728,11 @@ __metadata:
     graphql-http: "npm:^1.19.0"
     graphql-tag: "npm:^2.12.6"
     hasha: "npm:^5.2.2"
-    invariant: "npm:^2.2.4"
     is-relative: "npm:^1.0.0"
     is-relative-url: "npm:^3.0.0"
     joi: "npm:^17.9.2"
     json-loader: "npm:^0.5.7"
     latest-version: "npm:^7.0.0"
-    linkfs: "npm:^2.1.0"
     lmdb: "npm:2.5.3"
     lodash: "npm:^4.17.21"
     meant: "npm:^1.0.3"
@@ -12763,7 +12744,7 @@ __metadata:
     moment: "npm:^2.29.4"
     multer: "npm:^2.0.1"
     node-fetch: "npm:^2.6.11"
-    node-html-parser: "npm:^5.4.2"
+    node-html-parser: "npm:^7.1.0"
     normalize-path: "npm:^3.0.0"
     null-loader: "npm:^4.0.1"
     opentracing: "npm:^0.14.7"
@@ -12789,14 +12770,15 @@ __metadata:
     shallow-compare: "npm:^1.2.2"
     signal-exit: "npm:^3.0.7"
     slugify: "npm:^1.6.6"
-    socket.io: "npm:^4.8.1"
-    socket.io-client: "npm:^4.8.1"
+    socket.io: "npm:^4.8.3"
+    socket.io-client: "npm:^4.8.3"
     stack-trace: "npm:^0.0.10"
     string-similarity: "npm:^1.2.2"
     strip-ansi: "npm:^6.0.1"
     style-loader: "npm:^2.0.0"
     style-to-object: "npm:^0.4.1"
     terser-webpack-plugin: "npm:^5.3.9"
+    tiny-invariant: "npm:^1.3.3"
     tmp: "npm:^0.2.1"
     true-case-path: "npm:^2.2.1"
     type-of: "npm:^2.0.1"
@@ -12816,8 +12798,8 @@ __metadata:
     gatsby-sharp:
       optional: true
   bin:
-    gatsby: ./cli.js
-  checksum: 10c0/a28fe03ac12a375ef1dbbb9ac2bdeb4eb5345e884f95b242fe5b129f06beb62fac33d1d7c31f640c6c6bce5fdc2f770dd839c6fbd913535ce49e0d366fe1c5d4
+    gatsby: cli.js
+  checksum: 10c0/46c78b3af9e2542ad56f2e94464a68d6581f9133105ba5598cbcad916905751208675da696ac590c24173c85e3091b50226d95c9ea84ba75a048fccd230bbfab
   languageName: node
   linkType: hard
 
@@ -12909,13 +12891,6 @@ __metadata:
   version: 6.0.1
   resolution: "get-stream@npm:6.0.1"
   checksum: 10c0/49825d57d3fd6964228e6200a58169464b8e8970489b3acdc24906c782fb7f01f9f56f8e6653c4a50713771d6658f7cfe051e5eb8c12e334138c9c918b296341
-  languageName: node
-  linkType: hard
-
-"get-stream@npm:^8.0.1":
-  version: 8.0.1
-  resolution: "get-stream@npm:8.0.1"
-  checksum: 10c0/5c2181e98202b9dae0bb4a849979291043e5892eb40312b47f0c22b9414fc9b28a3b6063d2375705eb24abc41ecf97894d9a51f64ff021511b504477b27b4290
   languageName: node
   linkType: hard
 
@@ -13650,13 +13625,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"human-signals@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "human-signals@npm:5.0.0"
-  checksum: 10c0/5a9359073fe17a8b58e5a085e9a39a950366d9f00217c4ff5878bd312e09d80f460536ea6a3f260b5943a01fe55c158d1cea3fc7bee3d0520aeef04f6d915c82
-  languageName: node
-  linkType: hard
-
 "husky@npm:9.1.7":
   version: 9.1.7
   resolution: "husky@npm:9.1.7"
@@ -14043,15 +14011,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-docker@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "is-docker@npm:3.0.0"
-  bin:
-    is-docker: cli.js
-  checksum: 10c0/d2c4f8e6d3e34df75a5defd44991b6068afad4835bb783b902fa12d13ebdb8f41b2a199dcb0b5ed2cb78bfee9e4c0bbdb69c2d9646f4106464674d3e697a5856
-  languageName: node
-  linkType: hard
-
 "is-document.all@npm:^1.0.0":
   version: 1.0.0
   resolution: "is-document.all@npm:1.0.0"
@@ -14126,17 +14085,6 @@ __metadata:
   dependencies:
     is-extglob: "npm:^2.1.1"
   checksum: 10c0/17fb4014e22be3bbecea9b2e3a76e9e34ff645466be702f1693e8f1ee1adac84710d0be0bd9f967d6354036fd51ab7c2741d954d6e91dae6bb69714de92c197a
-  languageName: node
-  linkType: hard
-
-"is-inside-container@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "is-inside-container@npm:1.0.0"
-  dependencies:
-    is-docker: "npm:^3.0.0"
-  bin:
-    is-inside-container: cli.js
-  checksum: 10c0/a8efb0e84f6197e6ff5c64c52890fa9acb49b7b74fed4da7c95383965da6f0fa592b4dbd5e38a79f87fc108196937acdbcd758fcefc9b140e479b39ce1fcd1cd
   languageName: node
   linkType: hard
 
@@ -14307,13 +14255,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-stream@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "is-stream@npm:3.0.0"
-  checksum: 10c0/eb2f7127af02ee9aa2a0237b730e47ac2de0d4e76a4a905a50a11557f2339df5765eaea4ceb8029f1efa978586abe776908720bfcb1900c20c6ec5145f6f29d8
-  languageName: node
-  linkType: hard
-
 "is-string@npm:^1.1.1":
   version: 1.1.1
   resolution: "is-string@npm:1.1.1"
@@ -14417,24 +14358,6 @@ __metadata:
   dependencies:
     is-docker: "npm:^2.0.0"
   checksum: 10c0/a6fa2d370d21be487c0165c7a440d567274fbba1a817f2f0bfa41cc5e3af25041d84267baa22df66696956038a43973e72fca117918c91431920bdef490fa25e
-  languageName: node
-  linkType: hard
-
-"is-wsl@npm:^3.1.0":
-  version: 3.1.1
-  resolution: "is-wsl@npm:3.1.1"
-  dependencies:
-    is-inside-container: "npm:^1.0.0"
-  checksum: 10c0/7e5023522bfb8f27de4de960b0d82c4a8146c0bddb186529a3616d78b5bbbfc19ef0c5fc60d0b3a3cc0bf95a415fbdedc18454310ea3049587c879b07ace5107
-  languageName: node
-  linkType: hard
-
-"is64bit@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "is64bit@npm:2.0.0"
-  dependencies:
-    system-architecture: "npm:^0.1.0"
-  checksum: 10c0/9f3741d4b7560e2a30b9ce0c79bb30c7bdcc5df77c897bd59bb68f0fd882ae698015e8da81d48331def66c778d430c1ae3cb8c1fcc34e96c576b66198395faa7
   languageName: node
   linkType: hard
 
@@ -15332,13 +15255,6 @@ __metadata:
   version: 1.2.4
   resolution: "lines-and-columns@npm:1.2.4"
   checksum: 10c0/3da6ee62d4cd9f03f5dc90b4df2540fb85b352081bee77fe4bbcd12c9000ead7f35e0a38b8d09a9bb99b13223446dd8689ff3c4959807620726d788701a83d2d
-  languageName: node
-  linkType: hard
-
-"linkfs@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "linkfs@npm:2.1.0"
-  checksum: 10c0/6f5f82b4e69f907f533f3ad0fdf498b860a896eb8bdcdd773030db39e336ac3611b9f8d0f4653380f0e50916775f893bfab15cdbda2238197c41f537f9686315
   languageName: node
   linkType: hard
 
@@ -16477,13 +16393,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mimic-fn@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "mimic-fn@npm:4.0.0"
-  checksum: 10c0/de9cc32be9996fd941e512248338e43407f63f6d497abe8441fa33447d922e927de54d4cc3c1a3c6d652857acd770389d5a3823f311a744132760ce2be15ccbf
-  languageName: node
-  linkType: hard
-
 "mimic-response@npm:^1.0.0":
   version: 1.0.1
   resolution: "mimic-response@npm:1.0.1"
@@ -16882,13 +16791,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-html-parser@npm:^5.4.2":
-  version: 5.4.2
-  resolution: "node-html-parser@npm:5.4.2"
+"node-html-parser@npm:^7.1.0":
+  version: 7.1.0
+  resolution: "node-html-parser@npm:7.1.0"
   dependencies:
-    css-select: "npm:^4.2.1"
+    css-select: "npm:^5.1.0"
     he: "npm:1.2.0"
-  checksum: 10c0/5a46ce4dc29dcb656067a977ef977d09328b21d1e26e6105176230bb151970cf7deb2db0dd084abeb98106ac79a83102232ad0d9a45d0a686f3eb6931a048663
+  checksum: 10c0/8bee2616de374bb6f43b62cc8523f6d923cd199b2b7a42c6cf2ca503f1e89c32fb44195bd5af17d6fde1b992ad62c24465b29437213ae25f7770261fc9819173
   languageName: node
   linkType: hard
 
@@ -16979,15 +16888,6 @@ __metadata:
   dependencies:
     path-key: "npm:^3.0.0"
   checksum: 10c0/6f9353a95288f8455cf64cbeb707b28826a7f29690244c1e4bb61ec573256e021b6ad6651b394eb1ccfd00d6ec50147253aba2c5fe58a57ceb111fad62c519ac
-  languageName: node
-  linkType: hard
-
-"npm-run-path@npm:^5.1.0":
-  version: 5.3.0
-  resolution: "npm-run-path@npm:5.3.0"
-  dependencies:
-    path-key: "npm:^4.0.0"
-  checksum: 10c0/124df74820c40c2eb9a8612a254ea1d557ddfab1581c3e751f825e3e366d9f00b0d76a3c94ecd8398e7f3eee193018622677e95816e8491f0797b21e30b2deba
   languageName: node
   linkType: hard
 
@@ -17146,15 +17046,6 @@ __metadata:
   dependencies:
     mimic-fn: "npm:^2.1.0"
   checksum: 10c0/ffcef6fbb2692c3c40749f31ea2e22677a876daea92959b8a80b521d95cca7a668c884d8b2045d1d8ee7d56796aa405c405462af112a1477594cc63531baeb8f
-  languageName: node
-  linkType: hard
-
-"onetime@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "onetime@npm:6.0.0"
-  dependencies:
-    mimic-fn: "npm:^4.0.0"
-  checksum: 10c0/4eef7c6abfef697dd4479345a4100c382d73c149d2d56170a54a07418c50816937ad09500e1ed1e79d235989d073a9bade8557122aee24f0576ecde0f392bb6c
   languageName: node
   linkType: hard
 
@@ -17470,13 +17361,6 @@ __metadata:
   version: 3.1.1
   resolution: "path-key@npm:3.1.1"
   checksum: 10c0/748c43efd5a569c039d7a00a03b58eecd1d75f3999f5a28303d75f521288df4823bc057d8784eb72358b2895a05f29a070bc9f1f17d28226cc4e62494cc58c4c
-  languageName: node
-  linkType: hard
-
-"path-key@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "path-key@npm:4.0.0"
-  checksum: 10c0/794efeef32863a65ac312f3c0b0a99f921f3e827ff63afa5cb09a377e202c262b671f7b3832a4e64731003fa94af0263713962d317b9887bd1e0c48a342efba3
   languageName: node
   linkType: hard
 
@@ -20175,7 +20059,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"signal-exit@npm:^4.0.1, signal-exit@npm:^4.1.0":
+"signal-exit@npm:^4.0.1":
   version: 4.1.0
   resolution: "signal-exit@npm:4.1.0"
   checksum: 10c0/41602dce540e46d599edba9d9860193398d135f7ff72cab629db5171516cfae628d21e7bfccde1bbfdf11c48726bc2a6d1a8fb8701125852fbfda7cf19c6aa83
@@ -20262,7 +20146,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"socket.io-client@npm:^4.8.1":
+"socket.io-client@npm:^4.8.3":
   version: 4.8.4
   resolution: "socket.io-client@npm:4.8.4"
   dependencies:
@@ -20284,7 +20168,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"socket.io@npm:^4.8.1":
+"socket.io@npm:^4.8.3":
   version: 4.8.4
   resolution: "socket.io@npm:4.8.4"
   dependencies:
@@ -20700,13 +20584,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strip-final-newline@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "strip-final-newline@npm:3.0.0"
-  checksum: 10c0/a771a17901427bac6293fd416db7577e2bc1c34a19d38351e9d5478c3c415f523f391003b42ed475f27e33a78233035df183525395f731d3bfb8cdcbd4da08ce
-  languageName: node
-  linkType: hard
-
 "strip-indent@npm:^3.0.0":
   version: 3.0.0
   resolution: "strip-indent@npm:3.0.0"
@@ -20977,13 +20854,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"system-architecture@npm:^0.1.0":
-  version: 0.1.0
-  resolution: "system-architecture@npm:0.1.0"
-  checksum: 10c0/1969974ea5d31a9ac7c38f2657cfe8255b36f9e1d5ba3c58cb84c24fbeedf562778b8511f18a0abe6d70ae90148cfcaf145ecf26e37c0a53a3829076f3238cbb
-  languageName: node
-  linkType: hard
-
 "table@npm:^6.0.9":
   version: 6.9.0
   resolution: "table@npm:6.9.0"
@@ -21109,6 +20979,20 @@ __metadata:
     es5-ext: "npm:^0.10.64"
     next-tick: "npm:^1.1.0"
   checksum: 10c0/d0222d0c171d08df69e51462e3fa2085744d13f8ac82b27597db05db1a09bc4244e03ea3cebe89ba279fd43f45daa39156acbe5b6ae5a9b9d62d300543312533
+  languageName: node
+  linkType: hard
+
+"tiny-invariant@npm:^1.3.3":
+  version: 1.3.3
+  resolution: "tiny-invariant@npm:1.3.3"
+  checksum: 10c0/65af4a07324b591a059b35269cd696aba21bef2107f29b9f5894d83cc143159a204b299553435b03874ebb5b94d019afa8b8eff241c8a4cfee95872c2e1c1c4a
+  languageName: node
+  linkType: hard
+
+"tinyclip@npm:^0.1.12":
+  version: 0.1.15
+  resolution: "tinyclip@npm:0.1.15"
+  checksum: 10c0/8ebdcc60e0e9ba54edeae28158a7a96e94657ac9387cc03cd5ef6c51c36b92be2ebe10cf5e34c9382124ef766cf82784cca2c5db57cd7ab447b7d04880ee7579
   languageName: node
   linkType: hard
 
