@@ -74,7 +74,6 @@ function PluginReleases({pluginId, versions}) {
                             <div>
                                 <h5>Installation options</h5>
                                 <ul>
-                                    <li>{`Requires Jenkins ${version.requiredCore}`}</li>
                                     <li><InstallViaCLI pluginId={pluginId} version={version.version} /></li>
                                     <li>
                                         {'Download: '}
@@ -83,6 +82,7 @@ function PluginReleases({pluginId, versions}) {
                                         <a href={`https://updates.jenkins.io/download/plugins/${pluginId}/#${version.version}`}>{'checksums'}</a>
                                     </li>
                                 </ul>
+                                <div>{`Requires Jenkins ${version.requiredCore}`}</div>
                             </div>
                         </div>
                     </div>
