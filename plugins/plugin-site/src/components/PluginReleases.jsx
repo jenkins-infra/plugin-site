@@ -82,6 +82,7 @@ function PluginReleases({pluginId, versions}) {
                                         <a href={`https://updates.jenkins.io/download/plugins/${pluginId}/#${version.version}`}>{'checksums'}</a>
                                     </li>
                                 </ul>
+                                <div>{`Requires Jenkins ${version.requiredCore}`}</div>
                             </div>
                         </div>
                     </div>
