@@ -1,13 +1,13 @@
 // Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
-exports[`utils get plugin data for a wiki based plugin 1`] = `
+exports[`utils falls back to the plugin API after the wiki README keeps returning 503 1`] = `
 [
   {
     "baseHref": "https://wiki.jenkins-ci.org/display/JENKINS/",
     "id": "ios-device-connector <<< JenkinsPluginWiki",
     "internal": {
-      "content": "MISSING",
-      "contentDigest": "10d1208b485425756fcc932229386b02",
+      "content": "<html><head></head><body><p>This plugin lists up all the iOS devices connected to the master and all the Jenkins slaves, and provide operations to them.</p></body></html>",
+      "contentDigest": "52db69c5b2165fdb5d8570e2d309f649",
       "mediaType": "text/pluginhtml",
       "type": "JenkinsPluginWiki",
     },
