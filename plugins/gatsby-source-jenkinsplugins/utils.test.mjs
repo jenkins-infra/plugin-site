@@ -103,6 +103,55 @@ describe('utils', () => {
         await fetchPluginData({createNode, createNodeId, createContentDigest, reporter: _reporter, firstReleases, labelToCategory, stats});
         expect(createNode.mock.calls.filter(call => call[0].name === 'ios-device-connector').map(args => args[0])).toMatchSnapshot();
     }, 15000);
+    it('get plugin data falls back to the API when the README returns 503', async () => {
+        nock('https://updates.jenkins.io')
+            .get('/update-center.actual.json')
+            .reply(200, JSON.parse(await readText('update-center.actual.json')));
+        nock('https://updates.jenkins.io')
+            .get('/current/plugin-documentation-urls.json')
+            .reply(200, '{"ios-device-connector":{"url":"https://wiki.jenkins-ci.org/display/JENKINS/iOS+Device+Connector+Plugin"}}');
+        nock('https://www.jenkins.io')
+            .get('/doc/pipeline/steps/contents.json')
+            .reply(200, []);
+        nock('https://www.jenkins.io')
+            .get('/doc/developer/extensions/contents.json')
+            .reply(200, []);
+        nock('https://raw.githubusercontent.com:443')
+            .get('/jenkinsci/bom/master/bom-weekly/pom.xml')
+            .reply(200, '');
+        nock('https://raw.githubusercontent.com:443')
+            .get('/jenkinsci/jenkins/master/core/src/main/resources/jenkins/split-plugins.txt')
+            .reply(200, await readText('split-plugins.txt'));
+        nock('https://raw.githubusercontent.com:443')
+            .get('/jenkinsci/jenkins/master/core/src/main/resources/jenkins/canonical-labels.txt')
+            .reply(200, '');
+        const readme = nock('https://raw.githubusercontent.com:443')
+            .get('/jenkins-infra/plugins-wiki-docs/master/ios-device-connector/README.md')
+            .times(6)
+            .reply(503, 'Service Unavailable');
+        nock('https://plugins.jenkins.io')
+            .get('/api/plugin/ios-device-connector')
+            .reply(200, '{"wiki":{"content": "<p>Docs from the plugin API.</p>"}}');
+
+        const createNode = jest.fn().mockResolvedValue();
+        const createNodeId = jest.fn(key => key);
+        const firstReleases = {'ios-device-connector': new Date(0)};
+        const stats = {
+            'core': {'installations': [{total: 300000}, {total: 300000}]},
+            'ios-device-connector': {
+                'currentInstalls': 269, 'installations': [
+                    {'timestamp': 1590984000000, 'total': 349},
+                    {'timestamp': 1619841600000, 'total': 275},
+                    {'timestamp': 1622520000000, 'total': 269}]
+            }
+        };
+        await fetchPluginData({createNode, createNodeId, createContentDigest, reporter: _reporter, firstReleases, labelToCategory: {}, stats});
+        expect(readme.isDone()).toBe(true);
+        const wiki = createNode.mock.calls.map(args => args[0]).find(node => node.id === 'ios-device-connector <<< JenkinsPluginWiki');
+        expect(wiki).toBeDefined();
+        expect(wiki.internal.mediaType).toBe('text/pluginhtml');
+        expect(wiki.internal.content).toContain('Docs from the plugin API.');
+    }, 15000);
     it('get plugin healthScore data', async () => {
         nock('https://reports.jenkins.io')
             .get('/plugin-health-scoring/scores.json')

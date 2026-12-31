@@ -25,7 +25,7 @@ const API_URL = process.env.JENKINS_IO_API_URL || 'https://plugins.jenkins.io/ap
 
 axiosRetry(axios, {retries: 5, retryDelay: exponentialDelay});
 
-const requestGET = async ({url, reporter}) => {
+const requestGET = async ({url, reporter, optional = false}) => {
     const activity = reporter.activityTimer(`Fetching '${url}'`);
     activity.start();
 
@@ -38,6 +38,11 @@ const requestGET = async ({url, reporter}) => {
     } catch (err) {
         if (err && err.response && err.response.status == 404) {
             reporter.error(`${url} does not return any data`);
+            return null;
+        }
+        if (optional) {
+            // Optional content (such as a wiki README) falls back to the next source.
+            reporter.error(`error trying to fetch ${url}`, err);
             return null;
         }
         reporter.panic(`error trying to fetch ${url}`, err);
@@ -95,7 +100,7 @@ const getPluginContent = async ({wiki, pluginName, reporter, createNode, createC
     try {
         if (LEGACY_WIKI_URL_RE.exec(wiki.url)) {
             const url = `https://raw.githubusercontent.com/jenkins-infra/plugins-wiki-docs/master/${pluginName}/README.md`;
-            const body = await requestGET({reporter, url: url});
+            const body = await requestGET({reporter, url: url, optional: true});
             if (body) {
                 return createWikiNode('text/markdown', url, body);
             }
@@ -103,7 +108,7 @@ const getPluginContent = async ({wiki, pluginName, reporter, createNode, createC
         if (MARKDOWN_BLOB_RE.exec(wiki.url)) {
             const matches = wiki.url.match(MARKDOWN_BLOB_RE);
             const url = `https://raw.githubusercontent.com/${matches[1]}/${matches[2]}/${matches[3]}/${matches[4]}`;
-            const body = await requestGET({reporter, url: url});
+            const body = await requestGET({reporter, url: url, optional: true});
             if (body) {
                 return createWikiNode('text/markdown', url, body);
             }
