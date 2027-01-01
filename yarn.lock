@@ -5114,7 +5114,7 @@ __metadata:
     eslint: "npm:10.17.0"
     eslint-config-standard: "npm:17.1.0"
     eslint-plugin-import: "npm:2.32.0"
-    eslint-plugin-jest: "npm:29.18.14"
+    eslint-plugin-jest: "npm:29.18.15"
     eslint-plugin-n: "npm:18.6.0"
     eslint-plugin-promise: "npm:7.3.0"
     eslint-plugin-react: "npm:7.37.5"
@@ -11119,9 +11119,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:29.18.14":
-  version: 29.18.14
-  resolution: "eslint-plugin-jest@npm:29.18.14"
+"eslint-plugin-jest@npm:29.18.15":
+  version: 29.18.15
+  resolution: "eslint-plugin-jest@npm:29.18.15"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
@@ -11136,7 +11136,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/af0d51e397e1ca44e69afce1121c01e72886c3ca51d5c3a866d41323fc4e648901ef3ddd58ab122139f80aa076852720ab5336b77f884b38ee7066c698c3829c
+  checksum: 10c0/0555f1c35e1ed13463a6ea4df402e9add3f88103400b213237206b0dfd51bc0eaf80df010d378a24699f10d00ee0f2d6b0758d3e68efdf65cdb96fbf6e5d8964
   languageName: node
   linkType: hard
 
