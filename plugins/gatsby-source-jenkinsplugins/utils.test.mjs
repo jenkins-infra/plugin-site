@@ -6,6 +6,7 @@ import path, {dirname} from 'path';
 import {
     fetchPluginData,
     fetchPluginHealthScore,
+    fetchStats,
     fixGitHubUrl,
     markdownToHtml,
     sortVersions,
@@ -38,6 +39,26 @@ describe('utils', () => {
     });
     afterEach(() => {
         nock.cleanAll();
+    });
+    it('keeps plugin IDs starting with digits separate in the installation stats', async () => {
+        const months = Array.from({length: 12}, (_, i) => String(202501 + i));
+        const server = nock('https://stats.jenkins.io/jenkins-stats/svg')
+            .get('/total-jenkins.csv')
+            .reply(200, months.map(month => `"${month}","1000"`).join('\n'));
+        for (const month of months) {
+            server.get(`/${month}-plugins.csv`)
+                .reply(200, '"42crunch-security-audit","93"\n"42-other","7"\n"git","800"\n');
+        }
+
+        const stats = {};
+        await fetchStats({reporter: _reporter, stats});
+
+        expect(stats['42crunch-security-audit']).toMatchObject({currentInstalls: 93, currentInstallPercentage: 9.3});
+        expect(stats['42-other'].currentInstalls).toBe(7);
+        expect(stats.git.currentInstalls).toBe(800);
+        expect(stats.core.currentInstalls).toBe(1000);
+        expect(stats).not.toHaveProperty('42');
+        expect(stats).not.toHaveProperty('');
     });
     it('fix GitHub URL: submodule gets expanded', () => {
         expect(fixGitHubUrl('https://github.com/jenkinsci/blueocean-plugin/blueocean-bitbucket-pipeline', 'master'))
