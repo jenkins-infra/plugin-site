@@ -453,6 +453,9 @@ export const fetchStats = async ({reporter, stats}) => {
         const pluginInstalls = (await requestGET({url: pluginInstallsUrl, reporter})).split('\n');
         stats.core.installations[timeSpan - monthsAgo] = {timestamp: timestamp, total: coreInstalls};
         for (const pluginRow of pluginInstalls) {
+            if (!pluginRow.trim()) {
+                continue;
+            }
             const [pluginName, installs] = csvParse(pluginRow);
             stats[pluginName] = stats[pluginName] || {installations: []};
             stats[pluginName].installations[timeSpan - monthsAgo] = {
@@ -473,7 +476,9 @@ export const fetchStats = async ({reporter, stats}) => {
 };
 
 const csvParse = (row) => {
-    return row.split(',').map(s => s ? JSON.parse(s) : s).map(s => isNaN(parseInt(s)) ? s : parseInt(s));
+    // The first field is a month or a plugin ID, even when it starts with digits.
+    const [key, count] = row.split(',').map(field => JSON.parse(field));
+    return [key, Number(count)];
 };
 
 export const sortVersions = (allVersions) => {
