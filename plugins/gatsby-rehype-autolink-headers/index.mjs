@@ -62,8 +62,8 @@ export default ({htmlAst}, pluginOptions) => {
             }
         }
         if (!id) {
-            const slug = slugs.slug(toString(node).trim(), maintainCase);
-            id = removeAccents ? _.deburr(slug)() : slug;
+            const heading = toString(node).trim();
+            id = slugs.slug(removeAccents ? _.deburr(heading) : heading, maintainCase);
         }
         const label = id.split('-').join(' ').trim();
         if (prependId) {
