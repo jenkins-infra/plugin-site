@@ -104,7 +104,7 @@ function ScoreDetail({data: {name, components, value}}) {
                 </div>
             </div>
             <div className={`pluginHealth-score-components--list ${collapsed ? 'collapse' : ''}`}>
-                {components.sort((d1, d2) => d2.weight - d2.weight).map((component, idx) => {
+                {[...components].sort((d1, d2) => d2.weight - d1.weight).map((component, idx) => {
                     return (<ScoreComponent key={idx} component={component}/>);
                 })}
             </div>
@@ -140,7 +140,7 @@ function PluginHealthScore({healthScore: {value: score, date, details}}) {
                 </div>
             </div>
             <div>
-                {details.sort((d1, d2) => compareString(d1.name, d2.name)).map((data, idx) => {
+                {[...details].sort((d1, d2) => compareString(d1.name, d2.name)).map((data, idx) => {
                     return (
                         <ScoreDetail key={idx} data={data}/>
                     );
